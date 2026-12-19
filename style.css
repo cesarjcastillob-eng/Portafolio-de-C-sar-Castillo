@@ -285,16 +285,26 @@ footer {
 
 @media (max-width: 600px) {
     nav ul {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
+        display: flex;
+        justify-content: flex-start;
+        gap: 6px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 2px;
+        scrollbar-width: none;
+    }
+
+    nav ul::-webkit-scrollbar {
+        display: none;
+    }
+
+    nav ul li {
+        flex: 0 0 auto;
     }
 
     nav a {
         display: block;
-        width: 100%;
-        padding: 7px 6px;
-        text-align: center;
+        padding: 7px 10px;
         white-space: nowrap;
         font-size: 0.78rem;
     }
