@@ -4,14 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portafolio - César Castillo | UPTAEB</title>
-    <link rel="stylesheet" href="style.css?v=nav-vertical">
+    <meta name="description" content="Portafolio de Cesar Castillo, estudiante de Informatica especializado en desarrollo web y ciberseguridad.">
+    <link rel="stylesheet" href="style.css?v=profesional-2026">
 </head>
 <body>
 
     <div class="contenedor">
         <header id="inicio">
-            <h1>César Castillo</h1>
-            <p class="titulo-profesional">Estudiante de Informática · Desarrollo Web · Ciberseguridad</p>
+            <div class="hero-copia">
+                <p class="hero-etiqueta">Disponible para aprender y colaborar</p>
+                <h1>César Castillo</h1>
+                <p class="titulo-profesional">Estudiante de Informática · Desarrollo Web · Ciberseguridad</p>
+            </div>
+            <img src="img/perfil.jpg" alt="Foto de César Castillo" class="avatar-hero">
         </header>
 
         <nav class="navegacion" aria-label="Navegacion principal">
@@ -25,12 +30,12 @@
             </ul>
         </nav>
 
+        <main>
         <section id="sobre-mi" class="modulo">
             <h2>Sobre Mí</h2>
             <div class="contenido-flex">
-                <img src="img/perfil.jpg" alt="Foto de César Castillo" class="avatar">
                 <div>
-                    <p class="subtitulo"><strong>Estudiante de Ingeniería en Informática</strong></p>
+                    <p class="subtitulo"><strong>Estudiante de segundo trayecto de Informática</strong></p>
                     <p>Soy estudiante de segundo trayecto de Informática en Barquisimeto. Decidí estudiar esta carrera porque me gustan mucho las computadoras y el desarrollo de aplicaciones. Actualmente estoy enfocado en aprender las bases de la programación y el desarrollo web.</p>
                 </div>
             </div>
@@ -40,7 +45,7 @@
             <h2>Mis Intereses Profesionales</h2>
             <p>Áreas hacia las que deseo orientar mi formación y desarrollo profesional:</p>
 
-            <ul class="lista-skills">
+            <ul class="lista-skills lista-intereses">
                 <li>Inteligencia Artificial</li>
                 <li>Ciberseguridad</li>
                 <li>Desarrollo de Software</li>
@@ -75,30 +80,37 @@
             <div class="grid-proyectos">
                 <article class="tarjeta">
                     <img src="img/zavarce.jpg" alt="Vista del proyecto Zavarce Tu Optica" loading="lazy">
-                    <h3>PST: Zavarce Tu Óptica</h3>
-                    <p><strong>Problema:</strong> Los clientes necesitaban una forma clara de consultar servicios, horarios, ubicaciones y medios de contacto de Zavarce Tu Óptica.</p>
-                    <p><strong>Solución:</strong> Desarrollé una página web estática, adaptable y accesible desde dispositivos móviles.</p>
-                    <p><strong>Mi rol:</strong> Diseño, maquetación, implementación HTML/CSS, organización de imágenes y publicación en GitHub Pages.</p>
-                    <p><strong>Tecnologías:</strong> HTML5 y CSS</p>
-                    <p>
-                        <a class="boton-proyecto" href="https://github.com/cesarjcastillob-eng/pst-primer-ano" target="_blank" rel="noopener noreferrer">Repositorio</a>
-                        <a class="boton-proyecto" href="https://cesarjcastillob-eng.github.io/pst-primer-ano/" target="_blank" rel="noopener noreferrer">Ver demo</a>
-                    </p>
+                    <div class="tarjeta-contenido">
+                        <h3>PST: Zavarce Tu Óptica</h3>
+                        <p><strong>Problema:</strong> Los clientes necesitaban una forma clara de consultar servicios, horarios, ubicaciones y medios de contacto de Zavarce Tu Óptica.</p>
+                        <p><strong>Solución:</strong> Página web estática, adaptable y accesible desde dispositivos móviles.</p>
+                        <p><strong>Mi rol:</strong> Diseño, maquetación, HTML/CSS, organización de imágenes y publicación.</p>
+                        <p><strong>Tecnologías:</strong> HTML5 y CSS</p>
+                        <div class="acciones-proyecto">
+                            <a class="boton-proyecto" href="https://github.com/cesarjcastillob-eng/pst-primer-ano" target="_blank" rel="noopener noreferrer">Ver repositorio</a>
+                            <a class="boton-proyecto secundario" href="https://cesarjcastillob-eng.github.io/pst-primer-ano/" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                        </div>
+                    </div>
                 </article>
             </div>
         </section>
 
         <section id="contacto" class="modulo">
             <h2>Contacto</h2>
-            <p>Estoy abierto a oportunidades educativas y colaboraciones relacionadas con desarrollo web.</p>
-            <p><strong>Correo directo:</strong> <a href="mailto:cesarjcastillob@gmail.com">cesarjcastillob@gmail.com</a></p>
-
-            <h3 style="margin-top: 25px;">Redes Sociales</h3>
-            <div class="redes">
-                <a href="https://www.instagram.com/c.cast6/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-                <a href="https://www.facebook.com/share/19QWF7b5ho/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+            <div class="contacto-grid">
+                <div class="contacto-item">
+                    <span>Correo electrónico</span>
+                    <a href="mailto:cesarjcastillob@gmail.com">cesarjcastillob@gmail.com</a>
+                </div>
+                <div class="contacto-item">
+                    <span>Redes sociales</span>
+                    <a href="https://www.instagram.com/c.cast6/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                    <br>
+                    <a href="https://www.facebook.com/share/19QWF7b5ho/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                </div>
             </div>
         </section>
+        </main>
 
         <footer>
             <p>&copy; 2026 César Castillo - Todos los derechos reservados.</p>
