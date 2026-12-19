@@ -31,15 +31,8 @@ body {
 
 header {
     text-align: center;
-    padding: 24px 18px 12px;
-    margin-bottom: 30px;
-    position: sticky;
-    top: 8px;
-    z-index: 1000;
-    border: 1px solid var(--borde);
-    border-radius: 14px;
-    background-color: rgba(15, 23, 42, 0.96);
-    backdrop-filter: blur(8px);
+    padding: 24px 18px 18px;
+    margin-bottom: 8px;
 }
 
 header h1 {
@@ -49,17 +42,29 @@ header h1 {
 }
 
 .titulo-profesional {
-    margin: 2px 0 10px;
+    margin: 2px 0 0;
     color: var(--texto-suave);
     font-size: 0.92rem;
     font-weight: 600;
+}
+
+.navegacion {
+    position: sticky;
+    top: 8px;
+    z-index: 1000;
+    margin: 0 0 30px;
+    padding: 8px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background-color: rgba(15, 23, 42, 0.96);
+    backdrop-filter: blur(8px);
 }
 
 nav ul {
     list-style: none;
     display: flex;
     justify-content: center;
-    gap: 15px;
+    gap: 8px;
     flex-wrap: wrap;
 }
 
@@ -67,7 +72,7 @@ nav a {
     text-decoration: none;
     color: var(--texto);
     background-color: var(--panel);
-    padding: 8px 16px;
+    padding: 7px 12px;
     border: 1px solid var(--borde);
     border-radius: 6px;
     font-size: 0.9rem;
