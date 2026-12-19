@@ -6,7 +6,10 @@
     --texto-suave: #94a3b8;
     --color-principal: #38bdf8;
 }
-
+h1 {
+    text-align: center;
+    color:#0ea5e9;
+}
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
