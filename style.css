@@ -144,6 +144,22 @@ nav a:hover {
     margin-bottom: 5px;
 }
 
+.boton-proyecto {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--fondo);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 10px 8px 0 0;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.boton-proyecto:hover {
+    background-color: #0ea5e9;
+}
+
 /* Formulario */
 .formulario {
     background-color: var(--fondo);
