@@ -12,7 +12,8 @@
     --panel: #1e293b;
     --borde: #334155;
     --texto: #e2e8f0;
-    --texto-suave: #94a3b8;
+    --texto-suave: #b8c5d6;
+    --principal-oscuro: #0284c7;
     --color-principal: #38bdf8;
 }
 h1 {
@@ -172,7 +173,7 @@ nav a:hover {
 
 .boton-proyecto {
     display: inline-block;
-    background-color: var(--color-principal);
+    background-color: var(--principal-oscuro);
     color: var(--fondo);
     text-decoration: none;
     padding: 8px 12px;
@@ -219,7 +220,7 @@ nav a:hover {
 }
 
 button {
-    background-color: var(--color-principal);
+    background-color: var(--principal-oscuro);
     color: var(--fondo);
     border: none;
     padding: 10px 20px;
