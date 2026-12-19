@@ -51,8 +51,15 @@ header {
 
 header h1 {
     color: var(--color-principal);
-    margin-bottom: 20px;
+    margin-bottom: 2px;
     font-size: 2rem;
+}
+
+.titulo-profesional {
+    margin-bottom: 12px;
+    color: var(--texto-suave);
+    font-size: 0.92rem;
+    font-weight: 600;
 }
 
 nav ul {
