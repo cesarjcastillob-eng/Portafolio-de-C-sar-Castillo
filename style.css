@@ -29,7 +29,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: 0f172a;
+    background-color: #0f172a;
 }
 
 header h1 {
