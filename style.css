@@ -72,15 +72,15 @@ nav a:hover {
     background-color: var(--panel);
     border: 1px solid var(--borde);
     border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 25px;
+    padding: 35px;
+    margin-bottom: 35px;
 }
 
 .modulo h2 {
     color: var(--color-principal);
     border-bottom: 2px solid var(--borde);
-    padding-bottom: 10px;
-    margin-bottom: 20px;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
 }
 
 .modulo h3 {
@@ -124,14 +124,14 @@ nav a:hover {
 .grid-proyectos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    margin-top: 15px;
+    gap: 30px;
+    margin-top: 25px;
 }
 
 .tarjeta {
     background-color: var(--fondo);
     border: 1px solid var(--borde);
-    padding: 15px;
+    padding: 20px;
     border-radius: 8px;
 }
 
