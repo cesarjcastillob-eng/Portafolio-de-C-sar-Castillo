@@ -1,10 +1,20 @@
 @media (max-width: 600px){
     nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 8px;
     }
     nav a{
+        display: block;
+        text-align: center;
         font-size: 0.78rem;
         padding: 7px 9px;
+        white-space: nowrap;
+    }
+
+    .navegacion {
+        margin-left: 0;
+        margin-right: 0;
     }
 }
 :root {
