@@ -42,11 +42,6 @@ header {
     text-align: center;
     padding: 40px 0;
     margin-bottom: 30px;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background-color: rgba(15, 23, 42, 0.96);
-    backdrop-filter: blur(8px);
 }
 
 header h1 {
@@ -60,6 +55,23 @@ header h1 {
     color: var(--texto-suave);
     font-size: 0.92rem;
     font-weight: 600;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+.navegacion {
+    position: sticky;
+    top: 8px;
+    z-index: 1000;
+    margin-bottom: 30px;
+    padding: 8px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background-color: rgba(15, 23, 42, 0.96);
+    backdrop-filter: blur(8px);
 }
 
 nav ul {
