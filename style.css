@@ -1,3 +1,12 @@
+@media (max-width: 600px){
+    nav ul {
+        gap: 8px;
+    }
+    nav a{
+        font-size: 0.78rem;
+        padding: 7px 9px;
+    }
+}
 :root {
     --fondo: #0f172a;
     --panel: #1e293b;
@@ -30,11 +39,12 @@ body {
 header {
     text-align: center;
     padding: 40px 0;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: #0f172a;
+    background-color: rgba(15, 23, 42, 0.96);
+    backdrop-filter: blur(8px);
 }
 
 header h1 {
@@ -60,6 +70,10 @@ nav a {
     border-radius: 6px;
     font-size: 0.9rem;
     transition: 0.3s;
+}
+
+nav a:active {
+    transform: scale(0.96);
 }
 
 nav a:hover {
