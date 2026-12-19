@@ -31,14 +31,15 @@ body {
 
 header {
     text-align: center;
-    padding: 24px 18px 18px;
+    padding: 18px 18px 14px;
     margin-bottom: 8px;
 }
 
 header h1 {
     color: var(--color-principal);
-    margin-bottom: 2px;
-    font-size: 2rem;
+    margin-bottom: 4px;
+    font-size: 2.35rem;
+    letter-spacing: -1px;
 }
 
 .titulo-profesional {
@@ -52,31 +53,38 @@ header h1 {
     position: sticky;
     top: 8px;
     z-index: 1000;
-    margin: 0 0 30px;
-    padding: 8px;
+    width: fit-content;
+    max-width: calc(100% - 20px);
+    margin: 0 auto 30px;
+    padding: 6px;
     border: 1px solid var(--borde);
-    border-radius: 10px;
+    border-radius: 999px;
     background-color: rgba(15, 23, 42, 0.96);
-    backdrop-filter: blur(8px);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 26px rgba(2, 8, 23, 0.28);
 }
 
 nav ul {
     list-style: none;
     display: flex;
     justify-content: center;
-    gap: 8px;
+    gap: 5px;
     flex-wrap: wrap;
 }
 
 nav a {
     text-decoration: none;
     color: var(--texto);
-    background-color: var(--panel);
-    padding: 7px 12px;
+    background-color: rgba(30, 41, 59, 0.92);
+    box-shadow: 0 6px 14px rgba(2, 8, 23, 0.22);
+    padding: 7px 13px;
     border: 1px solid var(--borde);
-    border-radius: 6px;
+    border-radius: 999px;
     font-size: 0.9rem;
     transition: 0.3s;
+    display: block;
+    width: 100%;
+    text-align: left;
 }
 
 nav a:active {
@@ -260,6 +268,26 @@ footer {
 }
 
 @media (max-width: 600px) {
+    .contenedor {
+        max-width: none;
+        margin: 0 auto;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .navegacion {
+        position: sticky;
+        left: auto;
+        top: 8px;
+        transform: none;
+        width: 100%;
+        margin: 0 0 30px;
+        overflow: visible;
+        border-radius: 12px;
+    }
+
     nav ul {
         display: flex;
         justify-content: flex-start;
@@ -285,7 +313,4 @@ footer {
         font-size: 0.78rem;
     }
 
-    .navegacion {
-        padding: 8px;
-    }
 }
