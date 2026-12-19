@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - César Castillo | UPTAEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        
+        <header id="inicio">
+            <h1>César Castillo</h1>
+            <nav aria-label="Navegacion principal">
+                <ul>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#intereses">Intereses</a></li>
+                    <li><a href="#objetivos">Objetivos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="sobre-mi" class="modulo">
+            <h2>Sobre Mí</h2>
+            <div class="contenido-flex">
+                <img src="img/perfil.jpg" alt="Foto de César Castillo" class="avatar">
+                <div>
+                    <p class="subtitulo">Estudiante de Ingeniería en Informática</p>
+                    <p>Soy estudiante de primer año de Informática en Barquisimeto. Decidí estudiar esta carrera porque me gustan mucho las computadoras y el desarrollo de aplicaciones. Actualmente estoy enfocado en aprender las bases de la programación y el desarrollo web.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="intereses" class="modulo">
+            <h2>Mis Intereses</h2>
+            <p>Más allá de la programación, estas son algunas de las cosas que disfruto en mi tiempo libre:</p>
+            
+            <div class="contenido-flex" style="margin-top: 15px; align-items: flex-start;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>🎮 Videojuegos</h3>
+                    <p>Disfruto mucho de jugar en mi tiempo libre. Mis juegos favoritos actualmente son <strong>Brawl Stars</strong> y <strong>Minecraft</strong>.</p>
+                    
+                    <h3>🎵 Música</h3>
+                    <p>Escuchar música es uno de mis pasatiempos favoritos, me acompaña casi todo el tiempo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="objetivos" class="modulo">
+            <h2>Mis Objetivos</h2>
+            <p>Como estudiante de primer año en la UPTAEB, mis metas actuales y a futuro son:</p>
+            <ul class="lista-skills">
+                <li>Dominar el lenguaje de programación C++</li>
+                <li>Aprender desarrollo de aplicaciones</li>
+                <li>Trabajar en el área de Ciberseguridad</li>
+            </ul>
+        </section>
+
+        <section id="habilidades" class="modulo">
+            <h2>Habilidades</h2>
+            <ul class="lista-skills">
+                <li>Estructuración Web en HTML5</li>
+                <li>Diseño y Estilos en CSS3</li>
+                <li>Lógica de Programación</li>
+            </ul>
+        </section>
+
+        <section id="proyectos" class="modulo">
+            <h2>Proyectos</h2>
+            <p>Bienvenido a mi portafolio académico de desarrollo web.</p>
+            
+            <div class="grid-proyectos">
+                <article class="tarjeta">
+                    <img src="img/proyecto1.png" alt="Captura de pantalla de la practica web" loading="lazy">
+                    <h3>Práctica Web</h3>
+                    <p>Maquetación de página web utilizando etiquetas semánticas de HTML5.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="modulo">
+            <h2>Contacto</h2>
+            <p><strong>Correo:</strong> <a href="mailto:cesarjcastillob@gmail.com">cesarjcastillob@gmail.com</a></p>
+            
+            <h3>Mándame un mensaje</h3>
+            <form action="#" method="post" class="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+                </div>
+                <div class="campo">
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+
+            <h3 style="margin-top: 25px;">Redes Sociales</h3>
+            <div class="redes">
+                <a href="https://www.instagram.com/c.cast6/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                <a href="https://www.facebook.com/share/19QWF7b5ho/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 César Castillo - Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
