@@ -1,4 +1,3 @@
-/* Variables de color */
 :root {
     --fondo: #0f172a;
     --panel: #1e293b;
@@ -17,18 +16,20 @@ body {
     line-height: 1.6;
 }
 
-/* Contenedor principal */
 .contenedor {
-    max-width: 800px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 20px;
 }
 
-/* Encabezado y Menú */
 header {
     text-align: center;
     padding: 40px 0;
     margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: 0f172a;
 }
 
 header h1 {
@@ -62,7 +63,6 @@ nav a:hover {
     border-color: var(--color-principal);
 }
 
-/* Secciones */
 .modulo {
     background-color: var(--panel);
     border: 1px solid var(--borde);
@@ -84,7 +84,6 @@ nav a:hover {
     color: var(--texto-suave);
 }
 
-/* Sobre mí */
 .contenido-flex {
     display: flex;
     gap: 20px;
@@ -100,7 +99,6 @@ nav a:hover {
     border: 3px solid var(--color-principal);
 }
 
-/* Habilidades */
 .lista-skills {
     list-style: none;
     display: flex;
@@ -117,7 +115,6 @@ nav a:hover {
     font-size: 0.9rem;
 }
 
-/* Proyectos */
 .grid-proyectos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -160,7 +157,6 @@ nav a:hover {
     background-color: #0ea5e9;
 }
 
-/* Formulario */
 .formulario {
     background-color: var(--fondo);
     padding: 20px;
@@ -209,7 +205,6 @@ button:hover {
     background-color: #0ea5e9;
 }
 
-/* Redes sociales */
 .redes a {
     color: var(--color-principal);
     text-decoration: none;
@@ -222,7 +217,6 @@ button:hover {
     color: var(--texto);
 }
 
-/* Pie de página */
 footer {
     text-align: center;
     padding: 20px;
