@@ -9,6 +9,8 @@
 h1 {
     text-align: center;
     color:#0ea5e9;
+    font-size: 3rem;
+    letter-spacing: -1px;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -92,11 +94,12 @@ nav a:hover {
     gap: 20px;
     align-items: center;
     flex-wrap: wrap;
+    align-items: center;
 }
 
 .avatar {
-    width: 150px;
-    height: 150px;
+    width: 190px;
+    height: 190px;
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid var(--color-principal);
