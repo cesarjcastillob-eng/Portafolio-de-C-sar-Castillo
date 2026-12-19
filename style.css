@@ -132,12 +132,20 @@ nav a:hover {
     background-color: var(--fondo);
     border: 1px solid var(--borde);
     padding: 20px;
-    border-radius: 8px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgb(0, 0, 0, 0.24);
+    transition: 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-principal);
 }
 
 .tarjeta img {
     width: 100%;
-    height: auto;
+    height: 220px;
+    object-fit: cover;
     border-radius: 6px;
     margin-bottom: 10px;
 }
