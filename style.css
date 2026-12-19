@@ -282,3 +282,24 @@ footer {
     color: var(--texto-suave);
     font-size: 0.9rem;
 }
+
+@media (max-width: 600px) {
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        padding: 7px 6px;
+        text-align: center;
+        white-space: nowrap;
+        font-size: 0.78rem;
+    }
+
+    .navegacion {
+        padding: 8px;
+    }
+}
